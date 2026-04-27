@@ -1,0 +1,82 @@
+[
+  {
+    "appId": "novaseries",
+    "badge": "assets/featured-content/badges/iron-meridian.png",
+    "preview": "assets/featured-content/previews/iron-meridian.png",
+    "title": "Iron Meridian",
+    "rating": "Young Adult",
+    "description": "A deep-space naval drama following the crew of a generation ship caught between two warring interstellar factions."
+  },
+  {
+    "appId": "novaseries",
+    "badge": "assets/featured-content/badges/hollow-crown.png",
+    "preview": "assets/featured-content/previews/hollow-crown.png",
+    "title": "The Hollow Crown",
+    "rating": "Mature",
+    "description": "A ruthless political drama set in a crumbling monarchy, where every alliance is temporary and every throne has a price."
+  },
+  {
+    "appId": "novaseries",
+    "badge": "assets/featured-content/badges/ember-falls.png",
+    "preview": "assets/featured-content/previews/ember-falls.png",
+    "title": "Ember Falls",
+    "rating": "Young Adult",
+    "description": "A slow-burn mystery series set in a remote logging town, where a local disappearance ignites decades of buried secrets."
+  },
+  {
+    "appId": "flickhouse",
+    "badge": "assets/featured-content/badges/skybound.png",
+    "preview": "assets/featured-content/previews/skybound.png",
+    "title": "Skybound",
+    "rating": "Family",
+    "description": "An animated adventure following a young inventor and her mechanical bird as they navigate a world of floating islands above the clouds."
+  },
+  {
+    "appId": "flickhouse",
+    "badge": "assets/featured-content/badges/fracture-point.png",
+    "preview": "assets/featured-content/previews/fracture-point.png",
+    "title": "Fracture Point",
+    "rating": "Mature",
+    "description": "A burned intelligence agent unravels a conspiracy that reaches the highest levels of government before it tears the city apart."
+  },
+  {
+    "appId": "flickhouse",
+    "badge": "assets/featured-content/badges/last-cartographer.png",
+    "preview": "assets/featured-content/previews/last-cartographer.png",
+    "title": "The Last Cartographer",
+    "rating": "Teen",
+    "description": "A world-weary mapmaker discovers that the blank spaces on her charts lead to a civilization that should not exist."
+  },
+  {
+    "appId": "blitzarena",
+    "badge": "assets/featured-content/badges/void-protocol.png",
+    "preview": "assets/featured-content/previews/void-protocol.png",
+    "title": "Void Protocol",
+    "rating": "Mature",
+    "description": "A tactical team-based shooter set in a near-future world of covert operations, where precision and coordination determine survival."
+  },
+  {
+    "appId": "gigaplay",
+    "badge": "assets/featured-content/badges/starfall-drift.png",
+    "preview": "assets/featured-content/previews/starfall-drift.png",
+    "title": "Starfall Drift",
+    "rating": "Teen",
+    "description": "A roguelite space strategy game where you manage a desperate crew across a procedurally generated galaxy, making life-or-death decisions under fire."
+  },
+  {
+    "appId": "gigaplay",
+    "badge": "assets/featured-content/badges/crimson-harvest.png",
+    "preview": "assets/featured-content/previews/crimson-harvest.png",
+    "title": "Crimson Harvest",
+    "rating": "Mature",
+    "description": "A survival horror game set on a cursed rural farmstead, where each night the harvest moon rises and something walks the fields."
+  },
+  {
+    "appId": "gigaplay",
+    "badge": "assets/featured-content/badges/neon-cascade.png",
+    "preview": "assets/featured-content/previews/neon-cascade.png",
+    "title": "Neon Cascade",
+    "rating": "Young Adult",
+    "description": "A high-speed cyberpunk platformer where you vault across rain-soaked rooftops, dodging corporate enforcers and crumbling neon infrastructure."
+  }
+]

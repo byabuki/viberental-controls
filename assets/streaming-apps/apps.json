@@ -1,0 +1,38 @@
+[
+  {
+    "id": "flickhouse",
+    "icon": "assets/streaming-apps/icons/flickhouse.png",
+    "title": "FlickHouse",
+    "description": "A vast library of blockbusters, indie films, and award-winning cinema available on demand. New releases every Friday."
+  },
+  {
+    "id": "gigaplay",
+    "icon": "assets/streaming-apps/icons/gigaplay.png",
+    "title": "GigaPlay",
+    "description": "Live and on-demand gaming content from top streamers and esports tournaments around the world."
+  },
+  {
+    "id": "wavecast",
+    "icon": "assets/streaming-apps/icons/wavecast.png",
+    "title": "WaveCast",
+    "description": "Real-time live streaming for creators and viewers. Broadcast your own channel or tune into live events as they happen."
+  },
+  {
+    "id": "novaseries",
+    "icon": "assets/streaming-apps/icons/novaseries.png",
+    "title": "NovaSeries",
+    "description": "Binge-worthy TV series, prestige dramas, and comfort classics — all in one place with new episodes weekly."
+  },
+  {
+    "id": "blitzarena",
+    "icon": "assets/streaming-apps/icons/blitzarena.png",
+    "title": "BlitzArena",
+    "description": "The home of competitive esports. Watch live tournaments, match replays, and exclusive player breakdowns."
+  },
+  {
+    "id": "polarmax",
+    "icon": "assets/streaming-apps/icons/polarmax.png",
+    "title": "PolarMax",
+    "description": "Stunning nature documentaries, travel series, and slow-TV content for when you want something beautiful and calm."
+  }
+]
