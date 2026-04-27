@@ -4,6 +4,7 @@
     "badge": "assets/featured-content/badges/iron-meridian.png",
     "preview": "assets/featured-content/previews/iron-meridian.png",
     "title": "Iron Meridian",
+    "tagline": "A New Frontier. An Ancient War.",
     "rating": "Young Adult",
     "description": "A deep-space naval drama following the crew of a generation ship caught between two warring interstellar factions."
   },
@@ -12,6 +13,7 @@
     "badge": "assets/featured-content/badges/hollow-crown.png",
     "preview": "assets/featured-content/previews/hollow-crown.png",
     "title": "The Hollow Crown",
+    "tagline": "Power is not inherited. It is seized.",
     "rating": "Mature",
     "description": "A ruthless political drama set in a crumbling monarchy, where every alliance is temporary and every throne has a price."
   },
@@ -20,6 +22,7 @@
     "badge": "assets/featured-content/badges/ember-falls.png",
     "preview": "assets/featured-content/previews/ember-falls.png",
     "title": "Ember Falls",
+    "tagline": "Some fires never die.",
     "rating": "Young Adult",
     "description": "A slow-burn mystery series set in a remote logging town, where a local disappearance ignites decades of buried secrets."
   },
@@ -28,6 +31,7 @@
     "badge": "assets/featured-content/badges/skybound.png",
     "preview": "assets/featured-content/previews/skybound.png",
     "title": "Skybound",
+    "tagline": "The sky is only the beginning.",
     "rating": "Family",
     "description": "An animated adventure following a young inventor and her mechanical bird as they navigate a world of floating islands above the clouds."
   },
@@ -36,6 +40,7 @@
     "badge": "assets/featured-content/badges/fracture-point.png",
     "preview": "assets/featured-content/previews/fracture-point.png",
     "title": "Fracture Point",
+    "tagline": "Trust no one. Question everything.",
     "rating": "Mature",
     "description": "A burned intelligence agent unravels a conspiracy that reaches the highest levels of government before it tears the city apart."
   },
@@ -44,6 +49,7 @@
     "badge": "assets/featured-content/badges/last-cartographer.png",
     "preview": "assets/featured-content/previews/last-cartographer.png",
     "title": "The Last Cartographer",
+    "tagline": "Every map hides a secret.",
     "rating": "Teen",
     "description": "A world-weary mapmaker discovers that the blank spaces on her charts lead to a civilization that should not exist."
   },
@@ -52,6 +58,7 @@
     "badge": "assets/featured-content/badges/void-protocol.png",
     "preview": "assets/featured-content/previews/void-protocol.png",
     "title": "Void Protocol",
+    "tagline": "Breach. Clear. Execute.",
     "rating": "Mature",
     "description": "A tactical team-based shooter set in a near-future world of covert operations, where precision and coordination determine survival."
   },
@@ -60,6 +67,7 @@
     "badge": "assets/featured-content/badges/starfall-drift.png",
     "preview": "assets/featured-content/previews/starfall-drift.png",
     "title": "Starfall Drift",
+    "tagline": "Every run is your last. Until it isn't.",
     "rating": "Teen",
     "description": "A roguelite space strategy game where you manage a desperate crew across a procedurally generated galaxy, making life-or-death decisions under fire."
   },
@@ -68,6 +76,7 @@
     "badge": "assets/featured-content/badges/crimson-harvest.png",
     "preview": "assets/featured-content/previews/crimson-harvest.png",
     "title": "Crimson Harvest",
+    "tagline": "The fields remember.",
     "rating": "Mature",
     "description": "A survival horror game set on a cursed rural farmstead, where each night the harvest moon rises and something walks the fields."
   },
@@ -76,6 +85,7 @@
     "badge": "assets/featured-content/badges/neon-cascade.png",
     "preview": "assets/featured-content/previews/neon-cascade.png",
     "title": "Neon Cascade",
+    "tagline": "Jump. Dash. Survive.",
     "rating": "Young Adult",
     "description": "A high-speed cyberpunk platformer where you vault across rain-soaked rooftops, dodging corporate enforcers and crumbling neon infrastructure."
   }

@@ -85,7 +85,6 @@ def comp(*layers):
         base = Image.alpha_composite(base, layer.convert("RGBA"))
     return base
 
-def add_text(img, title, tag=None, tsz=76, ssz=32, tc=(255, 255, 255), sc=(210, 210, 210)):
     d = ImageDraw.Draw(img)
     w, h = img.size
     tf = fnt(tsz, bold=True)
@@ -155,7 +154,6 @@ def iron_meridian():
         glow_layer((PW,PH), hx+296, hy+32, 58, (70,150,255), 0.95),
         fade_bottom((PW,PH)),
     )
-    add_text(base, "IRON MERIDIAN", "A New Frontier. An Ancient War.")
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "Iron Meridian",
             "description": "A deep-space naval drama following the crew of a generation ship caught between two warring interstellar factions."}
@@ -205,8 +203,6 @@ def hollow_crown():
         glow_layer((PW,PH), PW//2, PH-420, 130, (210,170,50), 0.22),
         fade_bottom((PW,PH), 0.78),
     )
-    add_text(base, "THE HOLLOW CROWN", "Power is not inherited. It is seized.",
-             tc=(210,170,50), sc=(180,150,80))
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "The Hollow Crown",
             "description": "A ruthless political drama set in a crumbling monarchy, where every alliance is temporary and every throne has a price."}
@@ -254,7 +250,6 @@ def ember_falls():
         ea = rng2.randint(150, 255)
         de.ellipse([ex-er,ey-er,ex+er,ey+er], fill=(*ORANGE,ea))
     base = comp(base, ember_layer, fade_bottom((PW,PH), 0.72))
-    add_text(base, "EMBER FALLS", "Some fires never die.", tc=(255,198,95))
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "Ember Falls",
             "description": "A slow-burn mystery series set in a remote logging town, where a local disappearance ignites decades of buried secrets."}
@@ -297,8 +292,6 @@ def skybound():
         glow_layer((PW,PH), int(PW*.14), int(PH*.12), 210, (255,238,90), 0.38),
         fade_bottom((PW,PH), 0.52),
     )
-    add_text(base, "SKYBOUND", "The sky is only the beginning.",
-             tc=(255,252,195), sc=(255,240,155))
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "Skybound",
             "description": "An animated adventure following a young inventor and her mechanical bird as they navigate a world of floating islands above the clouds."}
@@ -352,7 +345,6 @@ def fracture_point():
         d2.rectangle([x,horizon-h3+55,x+w3,PH], fill=(8,6,14))
         x += w3 + rng2.randint(8,28)
     base = comp(base, fade_bottom((PW,PH), 0.78))
-    add_text(base, "FRACTURE POINT", "Trust no one. Question everything.")
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "Fracture Point",
             "description": "A burned intelligence agent unravels a conspiracy that reaches the highest levels of government before it tears the city apart."}
@@ -406,8 +398,6 @@ def last_cartographer():
     mountain_range(20, int(PH*.62), 185, 10, (28,18,8))
     mountain_range(30, int(PH*.72), 155, 8,  (14,9,3))
     base = comp(base, fade_bottom((PW,PH), 0.80))
-    add_text(base, "THE LAST CARTOGRAPHER", "Every map hides a secret.",
-             tc=(255,222,128), sc=(220,180,90))
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "The Last Cartographer",
             "description": "A world-weary mapmaker discovers that the blank spaces on her charts lead to a civilization that should not exist."}
@@ -474,7 +464,6 @@ def void_protocol():
         glow_layer((PW,PH), PW//2, vy, 210, (0,100,100), 0.18),
         fade_bottom((PW,PH), 0.80),
     )
-    add_text(base, "VOID PROTOCOL", "Breach. Clear. Execute.", tc=(0,232,222))
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "Void Protocol",
             "description": "A tactical team-based shooter set in a near-future world of covert operations, where precision and coordination determine survival."}
@@ -533,8 +522,6 @@ def starfall_drift():
         glow_layer((PW,PH), int(PW*.30),int(PH*.20), 75, (255,145,45), 0.75),
         fade_bottom((PW,PH), 0.80),
     )
-    add_text(base, "STARFALL DRIFT", "Every run is your last. Until it isn't.",
-             tc=(198,148,255))
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "Starfall Drift",
             "description": "A roguelite space strategy game where you manage a desperate crew across a procedurally generated galaxy, making life-or-death decisions under fire."}
@@ -583,7 +570,6 @@ def crimson_harvest():
     d2.rectangle([fx-8,fy-82,fx+8,fy], fill=(3,2,2))
     d2.ellipse([fx-13,fy-114,fx+13,fy-84], fill=(3,2,2))
     base = comp(base, fade_bottom((PW,PH), 0.80))
-    add_text(base, "CRIMSON HARVEST", "The fields remember.", tc=(198,58,58))
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "Crimson Harvest",
             "description": "A survival horror game set on a cursed rural farmstead, where each night the harvest moon rises and something walks the fields."}
@@ -642,7 +628,6 @@ def neon_cascade():
     d2.rectangle([pc_x-8,pc_y-52,pc_x+8,pc_y], fill=(4,2,9))
     d2.ellipse([pc_x-13,pc_y-75,pc_x+13,pc_y-52], fill=(4,2,9))
     base = comp(base, fade_bottom((PW,PH), 0.70))
-    add_text(base, "NEON CASCADE", "Jump. Dash. Survive.", tc=PINK, sc=CYAN)
     return {"badge": badge_p, "preview": save_preview(base, slug),
             "title": "Neon Cascade",
             "description": "A high-speed cyberpunk platformer where you vault across rain-soaked rooftops, dodging corporate enforcers and crumbling neon infrastructure."}
